@@ -1,0 +1,20 @@
+{
+  "name": "rpg-community-archiver",
+  "version": "1.0.0",
+  "description": "Scrape and index legacy MediaWiki, phpBB, and Discord content for RAG-powered search",
+  "type": "module",
+  "scripts": {
+    "parse-xml": "node scraping/parse_wiki_xml.js",
+    "generate-training": "node training/generate_training.js",
+    "combine-training": "node training/combine_training.js",
+    "finetune": "node training/finetune.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "chatgpt": "^5.2.2",
+    "dotenv": "^16.0.3",
+    "fs-extra": "^11.1.1",
+    "replicate": "^0.9.1",
+    "xml2js": "^0.4.23"
+  }
+}

@@ -1,0 +1,68 @@
+# Environment and secrets
+.env
+envfile
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Node
+node_modules/
+package-lock.json
+
+# FAISS indexes
+*.index
+*_faiss_index/
+
+# LlamaIndex storage
+*_index_storage/
+
+# Data files - scraped content, exports, training data
+*.xml
+*.pdf
+*.pkl
+*.ttf
+*.png
+*.jpg
+*.jpeg
+texts.json
+*.jsonl
+
+# Scraped/generated text content
+pages/
+pages-*/
+wiki-*/
+cleanpages/
+embeddings/
+training_data/
+topics/
+*topics/
+combined_*/
+processed_*/
+split_*/
+forum_batches/
+discord/
+audiobook/
+wikipages/
+*.txt
+!requirements.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+claude.md
+CLAUDE.md
